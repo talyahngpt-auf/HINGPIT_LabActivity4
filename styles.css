@@ -1,0 +1,107 @@
+/* Reset & basic styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #74ebd5, #ccace5, #c498e7);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #888;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#city-input:focus {
+    border-color: #007bff;
+}
+
+#search-btn {
+    padding: 12px 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#search-btn:hover {
+    background: #0056c1;
+    transform: translateY(-2px);
+}
+
+.weather-card {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(to bottom, #fefefe, #e0e0e0);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.weather-card:hover {
+    background: linear-gradient(to bottom, #fefefe, #dcdcdc);
+}
+
+.weather-card img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.weather-card h2 {
+    margin: 10px 0 5px;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.weather-card p {
+    margin: 5px 0;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.error {
+    color: #d93025;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+.hidden {
+    display: none;
+}
